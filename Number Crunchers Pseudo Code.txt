@@ -1,0 +1,13 @@
+// Create an array of 10 integers
+// Fill the array with random numbers between 1 and 100 using a for loop
+// Print out the array values
+// Calculate the sum using a foreach loop
+// Calculate the mean (average)
+// Sort the array to find the median
+// Since there are 10 elements, median = average of 5th and 6th numbers (index 4 and 5)
+// Find the mode (number that appears most often)
+// start assuming the first number is the mode
+// If this number appears more than the previous max, update the mode
+// Display all results
+// Loop through and print all numbers
+// New line after listing all numbers

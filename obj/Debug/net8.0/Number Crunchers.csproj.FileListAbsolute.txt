@@ -1,0 +1,14 @@
+C:\Users\galin\OneDrive - Ozarks Technical Community College\2025-Spring\CIS-120-101\Number Crunchers\bin\Debug\net8.0\Number Crunchers.exe
+C:\Users\galin\OneDrive - Ozarks Technical Community College\2025-Spring\CIS-120-101\Number Crunchers\bin\Debug\net8.0\Number Crunchers.deps.json
+C:\Users\galin\OneDrive - Ozarks Technical Community College\2025-Spring\CIS-120-101\Number Crunchers\bin\Debug\net8.0\Number Crunchers.runtimeconfig.json
+C:\Users\galin\OneDrive - Ozarks Technical Community College\2025-Spring\CIS-120-101\Number Crunchers\bin\Debug\net8.0\Number Crunchers.dll
+C:\Users\galin\OneDrive - Ozarks Technical Community College\2025-Spring\CIS-120-101\Number Crunchers\bin\Debug\net8.0\Number Crunchers.pdb
+C:\Users\galin\OneDrive - Ozarks Technical Community College\2025-Spring\CIS-120-101\Number Crunchers\obj\Debug\net8.0\Number Crunchers.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\galin\OneDrive - Ozarks Technical Community College\2025-Spring\CIS-120-101\Number Crunchers\obj\Debug\net8.0\Number Crunchers.AssemblyInfoInputs.cache
+C:\Users\galin\OneDrive - Ozarks Technical Community College\2025-Spring\CIS-120-101\Number Crunchers\obj\Debug\net8.0\Number Crunchers.AssemblyInfo.cs
+C:\Users\galin\OneDrive - Ozarks Technical Community College\2025-Spring\CIS-120-101\Number Crunchers\obj\Debug\net8.0\Number Crunchers.csproj.CoreCompileInputs.cache
+C:\Users\galin\OneDrive - Ozarks Technical Community College\2025-Spring\CIS-120-101\Number Crunchers\obj\Debug\net8.0\Number Crunchers.dll
+C:\Users\galin\OneDrive - Ozarks Technical Community College\2025-Spring\CIS-120-101\Number Crunchers\obj\Debug\net8.0\refint\Number Crunchers.dll
+C:\Users\galin\OneDrive - Ozarks Technical Community College\2025-Spring\CIS-120-101\Number Crunchers\obj\Debug\net8.0\Number Crunchers.pdb
+C:\Users\galin\OneDrive - Ozarks Technical Community College\2025-Spring\CIS-120-101\Number Crunchers\obj\Debug\net8.0\Number Crunchers.genruntimeconfig.cache
+C:\Users\galin\OneDrive - Ozarks Technical Community College\2025-Spring\CIS-120-101\Number Crunchers\obj\Debug\net8.0\ref\Number Crunchers.dll
